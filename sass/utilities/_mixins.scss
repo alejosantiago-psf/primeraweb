@@ -1,0 +1,37 @@
+@use "./variables" as *;
+
+@mixin orientacion ($align) {
+  display: flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items: $align;
+}
+
+@mixin tipografia ($background-color,$font-size,$padding,$text-decoration-style,$font-weight,$text-shadow,$box-shadow,$transition,$border-radius,$gap) {
+    color: $color_h;
+    background-color: $background-color;
+    font-size: $font-size;
+    padding: $padding;
+    text-decoration-style:$text-decoration-style;
+    font-weight: $font-weight;
+    text-shadow: $text-shadow;
+    box-shadow: $box-shadow;
+    transition: $transition;
+    border-radius: $border-radius;
+    gap: $gap;
+}
+
+@mixin tamano ($width,$height,$margin) {
+  width: $width;
+  height: $height;
+  margin: $margin;
+}
+
+@mixin orientacion2 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 30px;
+}

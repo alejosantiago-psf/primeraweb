@@ -1,0 +1,7 @@
+@use "../utilities/mixins" as *;
+@use "../utilities/variables" as *;
+
+body nav ul li a{
+    text-align:left;
+    font-weight: lighter;
+}

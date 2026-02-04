@@ -1,0 +1,7 @@
+@use "../utilities/mixins" as *;
+@use "../utilities/variables" as *;
+
+.icono {
+    @include tamano (100px,100px,0 5px);
+}
+
