@@ -5,3 +5,8 @@ body nav ul li a{
     text-align:left;
     font-weight: lighter;
 }
+
+.navbar{
+    background-color: $bgc;
+    border-bottom: 1px solid #eee;
+}
