@@ -3,5 +3,6 @@
 
 .icono {
     @include tamano (100px,100px,0 5px);
+    fill: white;
 }
 

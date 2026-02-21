@@ -1,94 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Compra-Farma</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="icon" href="./img/icono.ico" type="image/x-icon" class="icono">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CompraFarma - Tu farmacia de confianza online</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" href="./img/icono.ico" type="image/x-icon" class="icono" />
+    <meta name="author" content="Alejo Santiago" />
+    <meta
+      name="description"
+      content="Compra medicamentos y productos de farmacia al mejor precio. Envíos en 24h a todo el país. Consulta nuestro catálogo."
+    />
+    <meta name="robots" content="index, follow" />
+  </head>
+  <body>
     <!--Así se hace un comentario-->
-   
-   <header>
 
-    <!--<h1>CompraFarma</h1>-->
+    <header>
+      <!--<h1>CompraFarma</h1>-->
 
-<a class="navbar" href="#">
-  <img src="./img/icono.png" alt="CompraFarma" width="30" height="30">
-  <h1>CompraFarma</h1>
-</a>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <h1>CompraFarma</h1>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/comprar.html">comprar</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/nosotros.html">nosotros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/nuestros_clientes.html"
+                  >nuestros clientes</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./pages/contacto.html">contacto</a>
+              </li>
 
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="./pages/comprar.html">comprar</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="./pages/nosotros.html">nosotros</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="./pages/nuestros_clientes.html">nuestros clientes</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="./pages/contacto.html">contacto</a>
-        </li>
-        
-         <!-- LOGIN DROPDOWN -->
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="loginDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              Login
-            </a>
-            <div class="dropdown-menu dropdown-menu-end p-3" aria-labelledby="loginDropdown" style="min-width: 260px;">
-              <form action="/login" method="POST">
-                <div class="mb-2">
-                  <label for="dropdownEmail" class="form-label small">Email</label>
-                  <input type="email" class="form-control form-control-sm" id="dropdownEmail" placeholder="ejemplo@mail.com" name="email" required>
+              <!-- LOGIN DROPDOWN -->
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="loginDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Login
+                </a>
+                <div
+                  class="dropdown-menu dropdown-menu-end p-3"
+                  aria-labelledby="loginDropdown"
+                  style="min-width: 260px"
+                >
+                  <form action="/login" method="POST">
+                    <div class="mb-2">
+                      <label for="dropdownEmail" class="form-label small"
+                        >Email</label
+                      >
+                      <input
+                        type="email"
+                        class="form-control form-control-sm"
+                        id="dropdownEmail"
+                        placeholder="ejemplo@mail.com"
+                        name="email"
+                        required
+                      />
+                    </div>
+                    <div class="mb-2">
+                      <label for="dropdownPassword" class="form-label small"
+                        >Contraseña</label
+                      >
+                      <input
+                        type="password"
+                        class="form-control form-control-sm"
+                        id="dropdownPassword"
+                        name="password"
+                        required
+                      />
+                    </div>
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          id="dropdownRemember"
+                          name="remember"
+                        />
+                        <label
+                          class="form-check-label small"
+                          for="dropdownRemember"
+                          >Recordarme</label
+                        >
+                      </div>
+                      <button type="submit" class="btn btn-primary btn-sm">
+                        Entrar
+                      </button>
+                    </div>
+                    <div class="mt-2">
+                      <a href="./pages/forgot.html" class="small"
+                        >¿Olvidaste la contraseña?</a
+                      >
+                    </div>
+                  </form>
                 </div>
-                <div class="mb-2">
-                  <label for="dropdownPassword" class="form-label small">Contraseña</label>
-                  <input type="password" class="form-control form-control-sm" id="dropdownPassword" name="password" required>
-                </div>
-                <div class="d-flex justify-content-between align-items-center">
-                  <div class="form-check">
-                    <input class="form-check-input" type="checkbox" id="dropdownRemember" name="remember">
-                    <label class="form-check-label small" for="dropdownRemember">Recordarme</label>
-                  </div>
-                  <button type="submit" class="btn btn-primary btn-sm">Entrar</button>
-                </div>
-                <div class="mt-2">
-                  <a href="./pages/forgot.html" class="small">¿Olvidaste la contraseña?</a>
-                </div>
-              </form>
-            </div>
-          </li>
-          <!-- /LOGIN DROPDOWN -->
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="search"/>
-        <button class="btn btn-outline-success" type="submit">Buscar</button>
-      </form>
-    </div>
-  </div>
-</nav>
+              </li>
+              <!-- /LOGIN DROPDOWN -->
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Buscar"
+                aria-label="search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Buscar
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
 
-</header>
+    <main>
+      <!--<section id="Login">-->
 
-<main>
-
- <!--<section id="Login">-->
-
-<!--<h3>Login</h3>
+      <!--<h3>Login</h3>
 
 <form>
   <label for="nombre">mail</label>
@@ -101,49 +168,86 @@
 
   </form>-->
 
-<div class="container-fluid">
+      <div class="container-fluid">
+        <section id="Que_es_compra_farma">
+          <div class="accordion accordion-flush" id="accordionFlushExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseOne"
+                  aria-expanded="false"
+                  aria-controls="flush-collapseOne"
+                >
+                  ¿Qué es Comprafarma?
+                </button>
+              </h2>
+              <div
+                id="flush-collapseOne"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionFlushExample"
+              >
+                <div class="accordion-body">
+                  Un portal para acceder online a tus medicamentos con los
+                  mejores descuentos
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="flush-collapseTwo"
+                >
+                  ¿Cómo lo hacemos?
+                </button>
+              </h2>
+              <div
+                id="flush-collapseTwo"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionFlushExample"
+              >
+                <div class="accordion-body">
+                  Ponemos en contacto a compradores y farmacias buscando siempre
+                  el mejor precio
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#flush-collapseThree"
+                  aria-expanded="false"
+                  aria-controls="flush-collapseThree"
+                >
+                  ¿Cómo comprar?
+                </button>
+              </h2>
+              <div
+                id="flush-collapseThree"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionFlushExample"
+              >
+                <div class="accordion-body">
+                  Muy fácil registrese y comience a
+                  <a href="./pages/comprar.html">comprar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
 
-  <section id="Que_es_compra_farma">
-
-    <div class="accordion accordion-flush" id="accordionFlushExample">
-    <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
-        ¿Qué es Comprafarma?
-      </button>
-    </h2>
-    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">Un portal para acceder online a tus medicamentos con los mejores descuentos</div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
-        ¿Cómo lo hacemos?
-      </button>
-    </h2>
-    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">Ponemos en contacto a compradores y farmacias buscando siempre el mejor precio</div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-        ¿Cómo comprar?
-      </button>
-    </h2>
-    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">Muy fácil registrese y comience a <a href="./pages/comprar.html">comprar</a></div>
-    </div>
-  </div>
-</div>
-</section>
-</div>
-
-
-
-
-  <!--</section>
+      <!--</section>
 
     <section id="Que_es_compra_farma">
     <h2>¿Qué es Comprafarma?</h2>
@@ -156,55 +260,52 @@
     <p>Muy fácil registrese</a> y comience a <a href="./pages/comprar.html">comprar</a></p>
 
 </section>-->
- 
-<div class="container-fluid">
 
-        <section class="row" id="Nuestros_servicios">       
-            <h2>Nuestros servicios</h2>
-        
-        <div class="col-lg-4 col-md-4 col-4">
+      <div class="container-fluid">
+        <section class="row" id="Nuestros_servicios">
+          <h2>Nuestros servicios</h2>
+
+          <div class="col-lg-4 col-md-4 col-4">
             <figure class="ajuste">
-                <img src="./img/Farmacia.png" class="icono" alt="farmacia">
-                <figcaption>Compra online</figcaption>   
+              <img src="./img/Farmacia.png" class="icono" alt="farmacia" />
+              <figcaption>Compra online</figcaption>
             </figure>
-        </div>
-        
-        <div class="col-lg-4 col-md-4 col-4">
-            <figure class="ajuste">       
-                <img src="./img/delivery.png" class="icono" alt="delivery">
-                <figcaption>Delivery</figcaption> 
-            </figure>  
-        </div>    
+          </div>
 
-        <div class="col-lg-4 col-md-4 col-4">
-            <figure class="ajuste">      
-                <img src="./img/receta.png" class="icono" alt="gestión_de_recetas">
-                <figcaption>Recetas digitales</figcaption>
+          <div class="col-lg-4 col-md-4 col-4">
+            <figure class="ajuste">
+              <img src="./img/delivery.png" class="icono" alt="delivery" />
+              <figcaption>Delivery</figcaption>
             </figure>
-        </div>    
+          </div>
+
+          <div class="col-lg-4 col-md-4 col-4">
+            <figure class="ajuste">
+              <img
+                src="./img/receta.png"
+                class="icono"
+                alt="gestión_de_recetas"
+              />
+              <figcaption>Recetas digitales</figcaption>
+            </figure>
+          </div>
         </section>
+      </div>
+    </main>
 
-</div>    
-
-</main> 
-  
     <footer>
-        <!--Listas de cosas-->
-        <h3>Redes</h3>
-        <ul class="redes">
-            <li>facebook</li>
-            <li>instagram</li>
-            <li>linkedin</li>
-        </ul>
+      <!--Listas de cosas-->
+      <h3>Redes</h3>
+      <ul class="redes">
+        <li>facebook</li>
+        <li>instagram</li>
+        <li>linkedin</li>
+      </ul>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-</body>
-
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>
-
-
-
-
-
-
-
